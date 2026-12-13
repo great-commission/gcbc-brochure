@@ -554,26 +554,11 @@
         }
       ],
       "November": [{}],
-      "December": [
-        {
-          "title": "Ladies Close Off",
-          "date": "December 12th",
-          "time": "",
-          "location": "",
-          "description": ""
-        },
-        {
-          "title": "GCBC Christmas Dinner",
-          "date": "December 20th",
-          "time": "",
-          "location": "",
-          "description": ""
-        }
-      ]
+      "December": [{}]
     },
     "announcements": [
-      "October 2nd - Fundraiser BBQ",
-      "October 30th - November 01st: GCBC'S annual Victory Heights Family Camp"
+      "December 12th - Ladies Close Off",
+      "December 20th - GCBC Christmas Dinner"
     ],
     "contact": {
       "phone": "1-(868)-299-8281",
